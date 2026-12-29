@@ -1,10 +1,10 @@
-//section 1
-//ques 1
-// console.log("9" > "100");
-// console.log(9 > "100");
-// console.log("5" == 5 && "5" === 5)
-// console.log(null == 0)
-// console.log(undefined == null);
+// section 1
+// ques 1
+console.log("9" > "100");
+console.log(9 > "100");
+console.log("5" == 5 && "5" === 5)
+console.log(null == 0)
+console.log(undefined == null);
 
  //TRUE both values are the string so the first character is the 9 and 1 here 9 is the greater one
 //FALSE here 9 is a number so 9 is not greater than 100
